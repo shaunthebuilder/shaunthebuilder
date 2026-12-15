@@ -29,4 +29,4 @@ A through-line across these: build the tool I actually needed, ship it local-fir
 - Turning product intuition into working prototypes (rapid AI-assisted prototyping)
 
 ### 📯 Connect
-- LinkedIn: [linkedin.com/in/product-management](https://linkedin.com/in/product-management)
+- LinkedIn: [linkedin.com/in/shantanu-rastogi-ai-product](https://www.linkedin.com/in/shantanu-rastogi-ai-product/)
